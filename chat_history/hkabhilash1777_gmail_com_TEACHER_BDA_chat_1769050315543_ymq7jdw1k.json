@@ -1,0 +1,33 @@
+{
+  "chatId": "chat_1769050315543_ymq7jdw1k",
+  "userId": "hkabhilash1777@gmail.com",
+  "role": "TEACHER",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1769050319521",
+      "role": "user",
+      "text": "tell me a joke"
+    },
+    {
+      "id": "1769050319522",
+      "role": "model",
+      "text": "Why don't scientists trust atoms?\n\nBecause they make up everything!",
+      "isStreaming": false
+    },
+    {
+      "id": "1769050424440",
+      "role": "user",
+      "text": "tell a car name"
+    },
+    {
+      "id": "1769050424441",
+      "role": "model",
+      "text": "A common car name is **Toyota Camry**.",
+      "isStreaming": false
+    }
+  ],
+  "chatName": null,
+  "updatedAt": "2026-01-22T02:53:48.812Z",
+  "createdAt": "2026-01-22T02:52:01.538Z"
+}

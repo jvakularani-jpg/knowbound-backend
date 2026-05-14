@@ -1,0 +1,23 @@
+{
+  "BDA": {
+    "hkabhilash1777@gmail.com": {
+      "name": "Abhilash H K",
+      "email": "hkabhilash1777@gmail.com",
+      "password": "Ab@2002",
+      "phoneNumber": "7349032177",
+      "role": "TEACHER",
+      "assignedSubject": "BDA",
+      "createdAt": "2025-12-15T05:19:35.933Z"
+    }
+  },
+  "STUDENTS": {
+    "aidenethan727@gmail.com": {
+      "name": "abhilash",
+      "email": "aidenethan727@gmail.com",
+      "password": "Ac@2002",
+      "phoneNumber": "9999977777",
+      "role": "STUDENT",
+      "createdAt": "2025-12-15T05:25:37.912Z"
+    }
+  }
+}

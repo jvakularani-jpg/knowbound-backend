@@ -1,0 +1,33 @@
+{
+  "chatId": "chat_1765780182771_8pmjgoac0",
+  "userId": "hkabhilash1777@gmail.com",
+  "role": "TEACHER",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1765780182771",
+      "role": "user",
+      "text": "hey"
+    },
+    {
+      "id": "1765780182772",
+      "role": "model",
+      "text": "I'm sorry, I encountered an error. Please try again.",
+      "isStreaming": false
+    },
+    {
+      "id": "1765781184139",
+      "role": "user",
+      "text": "hey"
+    },
+    {
+      "id": "1765781184140",
+      "role": "model",
+      "text": "Hello! As your EduVerse AI assistant for Big Data Analytics, I'm ready to help. I see you've provided course materials and a syllabus.\n\nHow can I assist you today? Are you looking for:\n\n*   **Syllabus & Timetable Planning** (e.g., a schedule for the course)?\n*   **Important Questions** for a specific topic or the whole subject?\n*   **Resource Mapping** (e.g., which topics are covered by the uploaded materials)?\n*   **Content Assistance** (e.g., summaries, explanations of concepts)?\n*   Or something else entirely?\n\nJust let me know!",
+      "isStreaming": false
+    }
+  ],
+  "chatName": "omg",
+  "updatedAt": "2025-12-15T06:46:29.011Z",
+  "createdAt": "2025-12-15T06:29:45.627Z"
+}

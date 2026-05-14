@@ -1,0 +1,55 @@
+{
+  "chatId": "chat_1778733309188_ibe0jvdo0",
+  "userId": "aidenethan727@gmail.com",
+  "role": "STUDENT",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1778733309189",
+      "role": "user",
+      "text": "hey"
+    },
+    {
+      "id": "1778733309190",
+      "role": "model",
+      "text": "Hello! I'm your AI tutor for Big Data Analytics. I've reviewed your course materials, including the syllabus and the \"Introduction to Big Data Analytics.pdf\" document.\n\nHow can I help you today? Are you looking for:\n*   A study plan or schedule?\n*   Important questions for a specific topic or module?\n*   Explanations of Big Data concepts or the Hadoop ecosystem?\n*   Information about the resources you have?\n*   Anything else related to your Big Data Analytics course?",
+      "isStreaming": false
+    },
+    {
+      "id": "1778733354103",
+      "role": "user",
+      "text": "i want you to answer only to the questions which are related to the syllabus"
+    },
+    {
+      "id": "1778733354104",
+      "role": "model",
+      "text": "Understood. I will focus my responses exclusively on questions that are related to the topics and units outlined in the provided syllabus. If a question falls outside the scope of the syllabus, I will let you know.",
+      "isStreaming": false
+    },
+    {
+      "id": "1778733365070",
+      "role": "user",
+      "text": "what is my name"
+    },
+    {
+      "id": "1778733365071",
+      "role": "model",
+      "text": "I cannot tell you your name as that information is not available in the provided syllabus or course materials. My function is to answer questions related to the Big Data Analytics syllabus.",
+      "isStreaming": false
+    },
+    {
+      "id": "1778733381982",
+      "role": "user",
+      "text": "what is capital of india"
+    },
+    {
+      "id": "1778733381983",
+      "role": "model",
+      "text": "That's a great general knowledge question! However, my purpose is to assist you with questions related to the Big Data Analytics syllabus. The capital of India is not covered in our course materials.",
+      "isStreaming": false
+    }
+  ],
+  "chatName": null,
+  "updatedAt": "2026-05-14T04:36:55.838Z",
+  "createdAt": "2026-05-14T04:35:11.224Z"
+}

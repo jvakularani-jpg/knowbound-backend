@@ -1,0 +1,16 @@
+{
+  "chatId": "chat_1765781281930_6093d3m3q",
+  "userId": "hkabhilash1777@gmail.com",
+  "role": "TEACHER",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1765781281930",
+      "role": "user",
+      "text": "hello"
+    }
+  ],
+  "chatName": null,
+  "updatedAt": "2025-12-15T06:48:03.956Z",
+  "createdAt": "2025-12-15T06:48:03.956Z"
+}

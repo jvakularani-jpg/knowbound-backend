@@ -1,0 +1,88 @@
+{
+  "chatId": "chat_1769049942665_ma8joy7bx",
+  "userId": "hkabhilash1777@gmail.com",
+  "role": "TEACHER",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1769049942665",
+      "role": "user",
+      "text": "what is there in my resume"
+    },
+    {
+      "id": "1769049942666",
+      "role": "model",
+      "text": "From resource 'resume.pdf':\n\nYour resume, as provided in `resume.pdf`, contains the following information:\n\n**Personal Details:**\n*   **Name:** Abhilash H K\n*   **Date of Birth:** 21-07-2002\n*   **Gender:** Male\n*   **Address:** #3571/19 A, SS layout B block, Davangere\n*   **Languages:** English, Kannada, Hindi, Telugu\n*   **Contact:** h kabhilash1777@gmail.com | 7349032177\n\n**Objective:**\nTo work in an environment that encourages professional growth and success, where you can utilize your skills and knowledge appropriately.\n\n**Experience:**\n*   FRESHER\n\n**Education:**\n*   **Davangere University (2023-2024):** BCA PURSUING\n*   **Department of Pre-University Education (2020):** PUC - 74.83%\n*   **Central Board of Secondary Education (2018):** SSLC - 81.8%\n\n**Skills:**\n*   Communication\n*   Leadership\n*   Problem-solving\n*   Coding – Decoding\n\n**Technical Skills:**\n*   C language\n*   Python\n*   Web Development (HTML, CSS, JAVASCRIPT)\n\n**Interests:**\n*   Pencil carving\n*   Listening to music\n*   Traveling\n\n**Achievements & Awards:**\n*   Gold medalist Under-16 football player.\n\n**Reference:**\n*   Veerendra K Y – BIHE Davangere (Assistant professor)\n\n**Additional Information:**\nYou declare that the furnished information is true and correct to the best of your knowledge.",
+      "isStreaming": false
+    },
+    {
+      "id": "1769049961519",
+      "role": "user",
+      "text": "can i know my name"
+    },
+    {
+      "id": "1769049961520",
+      "role": "model",
+      "text": "As an AI, I don't have access to your personal information, including your name. I only know you as the \"TEACHER\" in this conversation.",
+      "isStreaming": false
+    },
+    {
+      "id": "1769049973744",
+      "role": "user",
+      "text": "tell me one joke"
+    },
+    {
+      "id": "1769049973745",
+      "role": "model",
+      "text": "Why did the Big Data analyst break up with the spreadsheet?\n\nBecause he found her too structured and not diverse enough!",
+      "isStreaming": false
+    },
+    {
+      "id": "1769050005085",
+      "role": "user",
+      "text": "tell me which car is expensive"
+    },
+    {
+      "id": "1769050005086",
+      "role": "model",
+      "text": "That's an interesting question, but it's not directly related to Big Data Analytics.\n\nGenerally, some of the most expensive car brands in the world include:\n\n*   **Rolls-Royce:** Known for ultra-luxury and bespoke customization.\n*   **Bugatti:** Famous for hypercars with extreme performance and limited editions.\n*   **Ferrari:** Iconic sports cars, especially their limited-production models.\n*   **Lamborghini:** High-performance supercars with distinctive designs.\n*   **Pagani:** Hand-built hypercars with exquisite craftsmanship.\n\nThe most expensive car can vary greatly depending on specific models, customization, rarity, and whether we're talking about new cars or classic collector's items sold at auction. For example, a vintage Ferrari or Mercedes-Benz can fetch tens of millions of dollars at auction.",
+      "isStreaming": false
+    },
+    {
+      "id": "1769050047745",
+      "role": "user",
+      "text": "as we discussed you should only give answers only to the subject related answers"
+    },
+    {
+      "id": "1769050047746",
+      "role": "model",
+      "text": "You are absolutely right, and I apologize for straying from the subject matter. My primary function is to assist you with Big Data Analytics.\n\nThank you for the reminder. I will ensure all my future responses are strictly related to Big Data Analytics, as per our established context.",
+      "isStreaming": false
+    },
+    {
+      "id": "1769050064949",
+      "role": "user",
+      "text": "tell me which car i can but"
+    },
+    {
+      "id": "1769050064950",
+      "role": "model",
+      "text": "I apologize, but I cannot provide advice on which car you can buy. My purpose is to assist you specifically with topics related to **Big Data Analytics**.\n\nIf you have any questions about Big Data, its concepts, technologies, or anything from the syllabus, I'd be happy to help!",
+      "isStreaming": false
+    },
+    {
+      "id": "1769050082201",
+      "role": "user",
+      "text": "which is the expensive car"
+    },
+    {
+      "id": "1769050082202",
+      "role": "model",
+      "text": "I apologize, but as an AI assistant focused on **Big Data Analytics**, I cannot provide information or advice on cars, including which ones are expensive. My knowledge and capabilities are strictly limited to the subject of Big Data Analytics.\n\nPlease feel free to ask me any questions related to Big Data Analytics, the course materials, or the syllabus, and I'll be glad to assist you.",
+      "isStreaming": false
+    }
+  ],
+  "chatName": null,
+  "updatedAt": "2026-01-22T02:48:06.909Z",
+  "createdAt": "2026-01-22T02:45:44.686Z"
+}

@@ -1,0 +1,33 @@
+{
+  "chatId": "chat_1773558132884_1v3o53672",
+  "userId": "aidenethan727@gmail.com",
+  "role": "STUDENT",
+  "subject": "BDA",
+  "messages": [
+    {
+      "id": "1773558132884",
+      "role": "user",
+      "text": "hi"
+    },
+    {
+      "id": "1773558132885",
+      "role": "model",
+      "text": "Hello! I'm your AI tutor for Big Data Analytics. How can I help you today?\n\nI have access to your course materials, including the syllabus and a document titled \"Introduction to Big Data Analytics.pdf\". I can help you with:\n\n*   **Understanding Big Data concepts**\n*   **Explaining the Hadoop Ecosystem**\n*   **Generating important questions** based on your syllabus\n*   **Creating study plans**\n*   **Summarizing documents**\n*   And much more!\n\nWhat would you like to focus on?",
+      "isStreaming": false
+    },
+    {
+      "id": "1773558146077",
+      "role": "user",
+      "text": "what is my name"
+    },
+    {
+      "id": "1773558146078",
+      "role": "model",
+      "text": "I do not have access to your personal information, including your name. I am an AI assistant designed to help you with your Big Data Analytics course.",
+      "isStreaming": false
+    }
+  ],
+  "chatName": null,
+  "updatedAt": "2026-03-15T07:02:30.980Z",
+  "createdAt": "2026-03-15T07:02:14.912Z"
+}
